@@ -74,3 +74,6 @@ Plans for future commits include:
 * add cucumber's specification by example technique in order to run data driven tests using a table of data
 * create better reports
 * increase test coverage
+
+### Future documentation
+* Document best practice for cucumber test framework, including data page modelling
