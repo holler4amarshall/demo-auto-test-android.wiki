@@ -13,8 +13,8 @@ In order to run the test project, you will require the following installations:
 2. Download this repository to folder from step #1 as per standard Git procedure
 Note that the test project already includes Uwe Trottman's Series Guide inside /Features/Support
 
-* [Appium] installed on your computer(http://appium.io)
+* [Appium](http://appium.io) installed on your computer
 
-* [Genymotion] installed on your computer(https://docs.genymotion.com/Content/01_Get_Started/Installation.htm)
+* [Genymotion](https://docs.genymotion.com/Content/01_Get_Started/Installation.htm) installed on your computer
 
 * 
