@@ -60,3 +60,9 @@ alternatively:
 
     >> cucumber -t @component_tests
 (this will initiate tests tagged as component tests)
+
+
+### Example test output
+Note that the test cases are a work in progress. The sample output here provides an indication of the log file output following successful run of the test cases. Note that the test cases will be refactored in order to improve the tests themselves and the reports. 
+
+![sample cucumber test output](https://codeontheroaddotinfo.files.wordpress.com/2016/08/screen-shot-2016-08-23-at-9-37-25-am.png?w=1080)
