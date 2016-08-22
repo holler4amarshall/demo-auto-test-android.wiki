@@ -5,8 +5,16 @@ This project was created in order to demonstrate a working example of automated 
 ## Test project
 This test project aims to demonstrate how Appium, Cucumber and Ruby can be used in order to create automated test cases for an Android app. 
 
-### Pre-requisites
-In order to run the test project, you will require the following set up: 
+### Installations
+In order to run the test project, you will require the following installations: 
 
-1. Download test-android-series-guide-with-appium project to your local drive
- 
+* Github 'demo-auto-test-android' project downloaded on your computer
+1. Create a folder on your computer for 'android-automation'
+2. Download this repository to folder from step #1 as per standard Git procedure
+Note that the test project already includes Uwe Trottman's Series Guide inside /Features/Support
+
+* [Appium installed on your computer](http://appium.io)
+
+* [Genymotion installed on your computer](https://docs.genymotion.com/Content/01_Get_Started/Installation.htm)
+
+* 
