@@ -32,8 +32,10 @@ Following successful installation and configuration according to the pre-requisi
 3. Run cucumber tests:
 
 Via command line, access the root folder where you saved the test project (e.g., 'android-automation')
+
     >> cucumber -t @e2e_tests
- (this will initiate the tests tagged as e2e that test features like adding a show, counting the show statistics, watching a show and re-counting the show statistics)
+
+(this will initiate the tests tagged as e2e that test features like adding a show, counting the show statistics, watching a show and re-counting the show statistics)
 
 
 alternatively: 
