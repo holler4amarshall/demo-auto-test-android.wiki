@@ -41,6 +41,10 @@ Alternatively, these tools will be provided as part of Android Studio
 * Note that the tests can be executed on real device or different emulators other than noted above. If changing these settings, please ensure that Appium points to the correct device. 
 
 * Install SeriesGuide application to emulator via command line (these commands may need to be executed in your Android-SDK folder)
+
+
+          ./adb devices
+
      
      ./adb devices
      ./adb install /<path to android-automation folder >/features/support/SeriesGuide-31.1.apk
