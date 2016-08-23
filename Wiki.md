@@ -14,8 +14,12 @@ In order to run the test project, you will require the following installations:
 
   1. Create a folder on your computer for 'android-automation'
   2. Download this repository to folder from step #1, per standard Git procedure.  
-  3. Note that the test project already includes Uwe Trottman's Series Guide inside /features/support
-  4. Modify the env.rb file (/android_automation/features/support/env.rb) within the demo-auto-test-android project (step #2) so that it points to the app (.apk) file (step #3). 
+  
+Note that the test project already includes Uwe Trottman's Series Guide inside /features/support
+  
+* demo-auto-test-android project env.rb file updated to point to .apk file on your local machine
+
+  3. Modify the env.rb file (/android_automation/features/support/env.rb) within the demo-auto-test-android project so that it points to the app (SeriesGuide-31.1.apk) file. 
 
 * [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer.
 For the purpose of this project, you will only need command line tools.
