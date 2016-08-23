@@ -29,12 +29,17 @@ Alternatively, these tools will be provided as part of Android Studio
     - Capabilities, Platform version: 6.0
     - Capabilities, Device name: Samsung
   - Set the following Advanced Android settings
-    - Advanced, Android SDK Path: point to your 'android-idk' folder on your local machine
+    - Advanced, Android SDK Path: point to your 'android-sdk' folder on your local machine
 
 * [Genymotion](https://docs.genymotion.com/Content/01_Get_Started/Installation.htm) installed on your computer & configured as follows: 
   - Add a virtual device: 'Custom Phone - 6.0.0 - API 23 - 768x1280
 
 * Note that the tests can be executed on real device or different emulators other than noted above. If changing these settings, please ensure that Appium points to the correct device. 
+
+* Install SeriesGuide application to emulator via command line (these commands may need to be executed in your Android-SDK folder)
+
+    >> ./adb devices
+    >> ./adb install /<path to android-automation folder >/features/support/SeriesGuide-31.1.apk
 
 
 ### Execute tests
