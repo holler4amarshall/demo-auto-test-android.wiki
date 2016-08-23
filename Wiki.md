@@ -73,6 +73,7 @@ alternatively:
     >> cucumber -t @component_tests
 (this will initiate tests tagged as component tests)
 
+When the test cases are running, you can watch the log file output on the command line, and you can see the steps being executed automatically in your Genymotion emulator. 
 
 ### Example test output
 Note that the test cases are a work in progress. The sample output here provides an indication of the log file output following successful run of the test cases. Note that the test cases will be refactored in order to improve the tests themselves and the reports. 
