@@ -17,8 +17,8 @@ In order to run the test project, you will require the following installations:
 
 Note that the test project already includes Uwe Trottman's Series Guide inside /Features/Support
 
-* [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer
-For the purpose of this project, you will only need command line tools 
+* [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer /n
+For the purpose of this project, you will only need command line tools /n
 Alternatively, these tools will be provided as part of Android Studio
 
 * [Appium](http://appium.io) installed on your computer & configured as follows: 
