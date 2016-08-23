@@ -26,17 +26,17 @@ For the purpose of this project, you will only need command line tools.
 Alternatively, these tools will be provided as part of Android Studio
 
 * Install / Configure [Appium](http://appium.io) on your computer as follows: 
-  - Set the following Basic Android settings
-    - Application, App path: point to the SeriesGuide-31.1.apk file inside folder from step #1
-    - Capabilities, Platform name: Android
-    - Capabilities, Automation name: Appium
-    - Capabilities, Platform version: 6.0
-    - Capabilities, Device name: Samsung
-  - Set the following Advanced Android settings
-    - Advanced, Android SDK Path: point to your 'android-sdk' folder on your local machine
+  1.  Set the following Basic Android settings
+    1.  Application, App path: point to the SeriesGuide-31.1.apk file inside folder from step #1
+    2.  Capabilities, Platform name: Android
+    3.  Capabilities, Automation name: Appium
+    4.  Capabilities, Platform version: 6.0
+    5.  Capabilities, Device name: Samsung
+  2.  Set the following Advanced Android settings
+    1.  Advanced, Android SDK Path: point to your 'android-sdk' folder on your local machine
 
 * Install / Configure [Genymotion](https://docs.genymotion.com/Content/01_Get_Started/Installation.htm)  on your computer as follows: 
-  - Add a virtual device: 'Custom Phone - 6.0.0 - API 23 - 768x1280
+  1.  Add a virtual device: 'Custom Phone - 6.0.0 - API 23 - 768x1280
 
 * Note that the tests can be executed on real device or different emulators other than noted above. If changing these settings, please ensure that Appium points to the correct device. 
 
