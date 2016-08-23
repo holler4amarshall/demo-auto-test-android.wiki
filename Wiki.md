@@ -38,8 +38,8 @@ Alternatively, these tools will be provided as part of Android Studio
 
 * Install SeriesGuide application to emulator via command line (these commands may need to be executed in your Android-SDK folder)
 
-    >> ./adb devices
-    >> ./adb install /<path to android-automation folder >/features/support/SeriesGuide-31.1.apk
+     >> ./adb devices
+     >> ./adb install /<path to android-automation folder >/features/support/SeriesGuide-31.1.apk
 
 
 ### Execute tests
