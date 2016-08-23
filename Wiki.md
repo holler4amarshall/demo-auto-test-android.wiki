@@ -17,8 +17,8 @@ In order to run the test project, you will require the following installations:
 
 Note that the test project already includes Uwe Trottman's Series Guide inside /Features/Support
 
-* [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer \n
-For the purpose of this project, you will only need command line tools \n
+* [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer.
+For the purpose of this project, you will only need command line tools.
 Alternatively, these tools will be provided as part of Android Studio
 
 * [Appium](http://appium.io) installed on your computer & configured as follows: 
@@ -45,8 +45,8 @@ Alternatively, these tools will be provided as part of Android Studio
 ### Execute tests
 Following successful installation and configuration according to the pre-requisites, you can execute the tests using the following process: 
 
-1. Play Genymotion emulator (Custom Phone - 6.0.0 - API23 - 768x1280)
-check successful by accessing your android-sdk folder on your command line, and executing the following code. The successfully connected device should appear in the output. 
+1. Play Genymotion emulator (Custom Phone - 6.0.0 - API23 - 768x1280).
+Check successful by accessing your android-sdk folder on your command line, and executing the following code. The successfully connected device should appear in the output. 
  
     >> ./adb devices
 
@@ -79,6 +79,7 @@ Plans for future commits include:
 * add cucumber's specification by example technique in order to run data driven tests using a table of data
 * create better reports
 * increase test coverage
+* improve readability by using page object pattern
 
 ### Future documentation
 * Document best practice for cucumber test framework, including data page modelling
