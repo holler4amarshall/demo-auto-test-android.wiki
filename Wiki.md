@@ -17,15 +17,15 @@ In order to run the test project, you will require the following installations:
   
 Note that the test project already includes Uwe Trottman's Series Guide inside /features/support
   
-* demo-auto-test-android project env.rb file updated to point to .apk file on your local machine
+* Update the 'demo-auto-test-android' project's env.rb file to point cucumber to the app (.apk) file on your local machine
 
   3. Modify the env.rb file (/android_automation/features/support/env.rb) within the demo-auto-test-android project so that it points to the app (SeriesGuide-31.1.apk) file. 
 
-* [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer.
+* Install [Android-SDK](https://developer.android.com/studio/index.html) on your computer.
 For the purpose of this project, you will only need command line tools.
 Alternatively, these tools will be provided as part of Android Studio
 
-* [Appium](http://appium.io) installed on your computer & configured as follows: 
+* Install / Configure [Appium](http://appium.io) on your computer as follows: 
   - Set the following Basic Android settings
     - Application, App path: point to the SeriesGuide-31.1.apk file inside folder from step #1
     - Capabilities, Platform name: Android
@@ -35,7 +35,7 @@ Alternatively, these tools will be provided as part of Android Studio
   - Set the following Advanced Android settings
     - Advanced, Android SDK Path: point to your 'android-sdk' folder on your local machine
 
-* [Genymotion](https://docs.genymotion.com/Content/01_Get_Started/Installation.htm) installed on your computer & configured as follows: 
+* Install / Configure [Genymotion](https://docs.genymotion.com/Content/01_Get_Started/Installation.htm)  on your computer as follows: 
   - Add a virtual device: 'Custom Phone - 6.0.0 - API 23 - 768x1280
 
 * Note that the tests can be executed on real device or different emulators other than noted above. If changing these settings, please ensure that Appium points to the correct device. 
@@ -77,9 +77,13 @@ Note that the test cases are a work in progress. The sample output here provides
 ![sample cucumber test output](https://codeontheroaddotinfo.files.wordpress.com/2016/08/screen-shot-2016-08-23-at-9-37-25-am.png?w=1080)
 
 ### Test structure
+* The 'env.rb' file contains libraries and configuration details specific to the application and devices under test. This file may be required to be edited for your individual needs. 
+
+* The 'hooks.rb' file contains set up and tear down steps for running the cucumber steps. 
+
 * Tags have been used to categorise tests. Eg @e2e_tests is used to categorise e2e regression style tests, @component_tests is used to categorise tests that will be more suited to lower level testing, @wip is used to categorise work in progress test cases for debugging purposes when creating tests. 
 
-* The 'env.rb' file contains libraries and configuration details. 
+* Specification by example (scenario_template) ... TBA. 
 
 ### What's to come in the next commits? 
 As of 23/8 early AM, the test cases are written in very basic format. 
