@@ -43,11 +43,10 @@ Alternatively, these tools will be provided as part of Android Studio
 * Install SeriesGuide application to emulator via command line (these commands may need to be executed in your Android-SDK folder)
 
 
-          ./adb devices
+          >> ./adb devices
+          >> ./adb install /<path to android-automation folder >/features/support/SeriesGuide-31.1.apk
 
      
-     ./adb devices
-     ./adb install /<path to android-automation folder >/features/support/SeriesGuide-31.1.apk
 
 ### Execute tests
 Following successful installation and configuration according to the pre-requisites, you can execute the tests using the following process: 
@@ -55,7 +54,7 @@ Following successful installation and configuration according to the pre-requisi
 1. Play Genymotion emulator (Custom Phone - 6.0.0 - API23 - 768x1280).
 Check successful by accessing your android-sdk folder on your command line, and executing the following code. The successfully connected device should appear in the output. 
 
-     ./adb devices
+          >>  ./adb devices
  
 
 2. Launch Appium (ensure it is listening to your emulator)
