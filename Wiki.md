@@ -5,7 +5,7 @@ This project was created in order to demonstrate a working example of automated 
 ## Test project
 This test project aims to demonstrate how Appium, Cucumber and Ruby can be used in order to create automated test cases for an Android app. 
 
-This project has been created and tested on Mac OSX El Capitan with Appium v. 1.5.3, Genymotion Custom Phone - 6.0.0 - API 23 - 768x1280, ruby v. 2.0.0p648, 
+This project has been created and tested on Mac OSX El Capitan with Appium v. 1.5.3, Genymotion Custom Phone - 6.0.0 - API 23 - 768x1280, ruby v. 2.0.0p648. 
 
 ### Pre-requisites
 In order to run the test project, you will require the following installations: 
