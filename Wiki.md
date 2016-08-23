@@ -13,9 +13,9 @@ In order to run the test project, you will require the following installations:
 * Github [demo-auto-test-android](https://github.com/holler4amarshall/demo-auto-test-android) project downloaded on your computer
 
 1. Create a folder on your computer for 'android-automation'
-2. Download this repository to folder from step #1, per standard Git procedure. 
-
-Note that the test project already includes Uwe Trottman's Series Guide inside /Features/Support
+2. Download this repository to folder from step #1, per standard Git procedure.  
+3. Note that the test project already includes Uwe Trottman's Series Guide inside /features/support
+4. Modify the env.rb file (/android_automation/features/support/env.rb) within the demo-auto-test-android project (step #2) so that it points to the app (.apk) file (step #3). 
 
 * [Android-SDK](https://developer.android.com/studio/index.html) installed on your computer.
 For the purpose of this project, you will only need command line tools.
@@ -71,6 +71,11 @@ alternatively:
 Note that the test cases are a work in progress. The sample output here provides an indication of the log file output following successful run of the test cases. Note that the test cases will be refactored in order to improve the tests themselves and the reports. 
 
 ![sample cucumber test output](https://codeontheroaddotinfo.files.wordpress.com/2016/08/screen-shot-2016-08-23-at-9-37-25-am.png?w=1080)
+
+### Test structure
+* Tags have been used to categorise tests. Eg @e2e_tests is used to categorise e2e regression style tests, @component_tests is used to categorise tests that will be more suited to lower level testing, @wip is used to categorise work in progress test cases for debugging purposes when creating tests. 
+
+* The 'env.rb' file contains libraries and configuration details. 
 
 ### What's to come in the next commits? 
 As of 23/8 early AM, the test cases are written in very basic format. 
