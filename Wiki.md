@@ -100,7 +100,6 @@ Plans for future commits include:
 ### Author's notes
 In order to create the tests, I used a number of tools not mentioned in the set up above. It may be beneficial to know these additional steps in order to understand the full framework. 
 
-* computer: Mac OSX El Capitan
 * text editor: [Sublime Text](https://www.sublimetext.com/download) 
 * text editor plugins: [Package Control.Sublime Package](https://packagecontrol.io/installation), including selections: sublime gherkin formatter, cucumber-completion
 * UIAutomatorViewer: (to inspect elements in app): part of Android-SDK
